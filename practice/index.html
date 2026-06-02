@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Delivery App</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&family=Play:wght@400;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Oswald:wght@200..700&family=Play:wght@400;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="root">
+        <div id="header">
+            <img id="zomato" src="https://b.zmtcdn.com/web_assets/b40b97e677bc7b2ca77c58c61db266fe1603954218.png" alt="">
+               <div id="header1">
+                    <form>
+                        <input id="searchbar"   type="text" placeholder= "  🔍  Search for restaurant, cuisine or a dish">
+                     </form>
+                     <div id="header2">
+                        <p id="p1">Log in</p>
+                        <p id="p2">Sign up</p>
+                     </div>
+                </div>
+        </div>
+
+        <div id="footer">
+            <span id="s1" class="s"> Home </span>
+            <span id="slash1" class="s"> / </span>
+            <span id="s2" class="s"> India</span>
+            <span id="slash2" class="s"> / </span>
+            <span id="s3" class="s"> Mumbai Restaurants</span>
+        </div>
+
+        <div id="imgdiv"><img id="img1" src="https://img.magnific.com/premium-photo/fork-knife-with-plates_92242-261.jpg" alt=""></div>
+        <div id="imgdiv2"><img id="img2" src="https://www.shutterstock.com/image-vector/food-delivery-boy-icon-motorbike-600nw-2540826093.jpg" alt=""></div>
+        <div id="imgdiv3"><img id="img3" src="https://www.foodandwine.com/thmb/b0Q5LywLXfkLP2wJyNgKGnmLFag=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/The-Lovesick-Crocodile-FT-RECIPE1023-9181a7c9a7ab4eeb93bbfe41d675e6c5.jpg" alt=""></div>
+
+        <div id="choice">
+             <span id="c1" class="s"><a href="https://www.zomato.com/mumbai/dine-out" class="category-link">Dining Out</a></a></span>
+            <span id="c2" class="s"><a href="https://www.zomato.com/mumbai/restaurants?category=1" class="category-link">Delivery</a></a></span>
+            <span id="c3" class="s"><a href="https://www.zomato.com/mumbai/drinks-and-nightlife" class="category-link">Nightlife</a></span>
+        </div>
+    </div>
+
+    <div id="buttons">
+        <button id="one">Filters</button>
+        <button id="two">Offers</button>
+        <button id="three">Rating: 4.5+</button>
+        <button id="four">Pet friendly</button>
+        <button id="five">Outdoor seating</button>
+        <button id="six">Serves Alcohol</button>
+        <button id="seven">Open Now</button>
+    </div>
+    
+    <!-- Filter options popup -->
+     <div id="filter_popup" class="hidden">
+        <h1 id="filter">Filters</h1>
+        <br>
+        <hr>
+        <div id="infilter">
+            <div class="filterOption">
+            <input type="radio" id="sortBypopularity" name="filterOption" value="rating">
+            <label for="sortBypopularity">Popularity</label>
+        </div>
+         <div class="filterOption">
+            <input type="radio" id="High/low" name="filterOption" value="HightoLow">
+            <label for="High/low">Rating: High to Low</label>
+        </div>
+         <div class="filterOption">
+            <input type="radio" id="CostLowHigh" name="filterOption" value="LowtoHigh">
+            <label for="CostLowHigh">Cost: Low to High</label>
+        </div>
+         <div class="filterOption">
+            <input type="radio" id="CostHightolow" name="filterOption" value="HightoLow">
+            <label for="CostHightolow">Cost: High to Low</label>
+        </div>
+         <div class="filterOption">
+            <input type="radio" id="Distanceoption" name="filterOption" value="Distance">
+            <label for="Distanceoption">Distance</label>
+        </div>
+        <button id="closeFilter">Clearall</button>
+        <button id="applyFilter">Apply</button>
+        </div>
+        <div id="first">
+        <div class="linear"></div> 
+            <span id="sort">Sort by</span>
+            <h2 id="popularity">Popularity</h2>
+        </div>
+        <div id="second"></div>
+        <div id="third"></div>
+        <div id="fourth"></div>
+        <hr>
+    </div> 
+
+    <div id="ad"><img id="adimg" src="https://b.zmtcdn.com/data/o2_assets/e067a1cf0d3fe27b366402b98b994e9f1716296909.png" alt=""></div>
+
+    <h2>Restaurants in Mumbai</h2>
+
+    <div id="main"></div>
+    <script src="first.js"></script>
+</body>
+</html>
+
+

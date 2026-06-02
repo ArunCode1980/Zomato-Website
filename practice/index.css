@@ -1,0 +1,512 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+#root{
+    background-color: rgb(255, 255, 255);
+    height: 220px;
+
+}
+#header{
+    position: absolute;
+}
+#zomato{
+    margin-left: 210px;
+    height: 30px;
+    width: 150px;
+    margin-top: 30px;
+}
+#searchbar{
+
+    height: 60px;
+    width: 800px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px -4px black;
+    margin-left: 380px;
+    border: none;
+    font-size: 18px;
+}
+#header1{
+    margin-top: -50px;
+}
+#p1{
+    margin-left: 1270px;
+    font-size: 20px;
+    margin-top: -45px;
+    color: rgb(123, 130, 130);
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+#p2{
+    margin-left: 1370px;
+    font-size: 20px;
+    margin-top: -24px;
+    color: rgb(123, 130, 130);
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+#footer{
+     position: absolute;
+     margin-top: 100px;
+     margin-left: 210px;
+     font-family: Arial, Helvetica, sans-serif;
+     color: rgb(123, 130, 130);
+}
+#s2{
+    margin-left: 5px;
+}
+#s3{
+    margin-left: 5px;
+}
+#slash1{
+    margin-left: 5px;
+}
+#slash2{
+    margin-left: 5px;
+}
+#choice{
+     position: absolute;
+     margin-top: 165px;
+     margin-left: 210px;
+     font-family: Arial, Helvetica, sans-serif;
+     color: rgb(123, 130, 130);
+}
+#c1,#c2,#c3{
+    font-size: 22px;
+}
+#c1{
+    margin-left: 100px;
+}
+#c2{
+    margin-left: 120px;
+}
+.category-link {
+  text-decoration: none;   /* removes underline */
+  color:  rgb(123, 130, 130);           /* make text simple black */
+  font-size: 20px;         /* optional: match dining out fontsize */
+  font-weight: 500;        /* optional */
+}
+
+.category-link:hover {
+  color: black;            /* keep same color on hover */
+}
+#c3{
+    margin-left: 135px;
+}
+#img1{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    margin-top: 140px;
+    margin-left: 230px;
+}
+#imgdiv,#imgdiv2, #imgdiv3{
+    position: absolute;
+}
+#img2{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+#imgdiv2{
+     margin-top: 140px;
+         margin-left: 460px;
+}
+#img3{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+#imgdiv3{
+     margin-top: 140px;
+     margin-left: 660px;
+}
+
+
+/* BUTTONS  */
+
+#buttons{
+    padding: 20px;
+    background-color: rgb(249, 246, 246);
+    height: 60px;
+    position:sticky;
+}
+#one{
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 190px;
+    width: 80px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130); 
+}
+#one:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#two{
+    padding: 10px;
+    width: 80px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#two:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#three{
+    padding: 10px;
+    width: 120px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#three:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#four{
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#four:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#five{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#five:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#six{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#six:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+#seven{
+    padding: 10px;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 178, 178);
+    margin-left: 10px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(123, 130, 130);
+}
+#seven:hover{
+    background-color: rgb(177, 184, 184); 
+    color: white;
+    border: none;
+}
+
+/* Filter listening */
+
+#filter_popup{
+    height: 600px;
+    width: 830px;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+    margin-left: 400px;
+    margin-top: -250px;
+    box-shadow: 0px 0px 10px -4px black;
+    border-radius: 10px;
+}
+.hidden{
+    display: none;
+}
+#filter{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    color: rgb(39, 40, 40);
+    margin-top: 15px;
+    margin-left: 25px;
+}
+#first, #second, #third, #fourth{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    color: rgb(39, 40, 40);
+    height: 110px;
+    width: 200px;
+    background-color: rgb(232, 235, 235);
+}
+
+
+/* First filter******************************************* */
+#first{
+    background-color: rgb(255, 253, 253);
+}
+.linear{
+    height: 110px;
+    width: 4px;
+    background-color: rgb(240, 118, 118);
+    border-radius: 10px;
+}
+#sort{
+    position: absolute;
+    margin-left: 40px;
+    margin-top: -85px;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+#popularity{
+     position: absolute;
+    margin-left: 40px;
+    margin-top: -55px;
+    font-size: 25px;
+    color: rgb(240, 118, 118);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ********************************************************** */
+
+/* Filtr options UL */
+
+#infilter{
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 20px;
+}
+.filterOption{
+    margin-top: 20px;
+    font-size: 25px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/* ******************************** */
+
+#closeFilter{
+    margin-top: 205px;
+    margin-left: 300px;
+    padding: 10px 20px;
+    background-color: rgb(172, 174, 174);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 45px;
+    width: 120px;
+    font-size: 20px;
+}
+
+#closeFilter:hover{
+    background-color: rgb(196, 199, 199);;
+}
+#applyFilter{
+    padding: 10px 20px;
+    background-color: #f39a8e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 45px;
+    width: 120px;
+    font-size: 20px;
+}
+#applyFilter:hover{
+    background-color: #e78181;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* AD IMG */
+
+#ad{
+    height: 250px;
+    width: 1000px;
+    background-color: antiquewhite;
+    margin-left: 210px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+#adimg{
+    height: 250px;
+    width: 1250px;
+
+}
+
+.card {
+    width: 398px;
+    height: 350px;
+    background-color: white;
+    margin: 20px;
+    margin-left: 0px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+    border-bottom: 2px solid rgb(227, 173, 66);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card_content{
+    padding: 15px;
+}
+
+#card_image{
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+h2{
+    margin-left: 210px;
+    margin-top: 20px;
+    font-size: 35px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;;
+}
+/* Restaurant Name and Rating */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.h3{
+     margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.rating{
+    background-color: #f4b400;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    color: #fff;
+    height: 15px;
+    display: flex;
+    align-items: center;
+}
+
+/* Food Type and Price */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.card_address {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+h3{
+    font-family: sans-serif;
+}
+
+#food{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: rgb(56, 58, 58);
+}
+
+#price{
+    margin-left: 170px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(56, 58, 58);
+}
+
+#address{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    color: rgb(123, 130, 130);
+}
+
+#distance{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    color: rgb(123, 130, 130);
+}
+#main{
+    margin-left: 220px;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* background-color: rosybrown; */
+}
+
+
+
+
+
+
